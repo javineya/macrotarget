@@ -71,6 +71,13 @@ flutter run
 - Add daily reset logic and history charts
 - Add export/share for progress snapshots
 
+## TODO
+
+- Add history function to see the additions of macros throughout the day, either via the increment/decrement buttons or the shortcut menu.
+- Add calorie estimate to the bottom of the main panel.
+- Add calorie estimate to the "view" panel for previous entries accessed via the calendar.
+- Calories are NOT alterable, simply calculated based on the macro data.
+
 ## License
 
 No license file is currently defined.
