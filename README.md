@@ -8,19 +8,16 @@ The current build focuses on a fast manual workflow:
 - Add or subtract using preset increments
 - Lock a macro with long-press
 - Monitor progress against per-macro targets in live visual bars
+- Use the Shortcut menu to add basic foods
+- Add custom food shortcuts
 
 ## Current UI Behavior
 
 - Three macro cylinders: Protein, Fat, Carbs
-- Target-aware sizing:
-  - Cylinder body height is proportional to target value
-  - Fixed caps remain constant size
-  - Selected-state highlight growth is visual only and excluded from target sizing logic
 - Progress fill animates from bottom to top
 - Top/bottom caps show:
-  - Target delta
-  - Current value
-  - Lock icon when applicable
+  - Target Value
+  - Current Value
 
 ## Controls
 
@@ -28,12 +25,14 @@ The current build focuses on a fast manual workflow:
 - Long-press P/F/C button or corresponding bar to lock/unlock that macro
 - Tap increment buttons (1, 5, 10, 25) to change active macro
 - Use + / - toggle to switch between add and subtract modes
+- Use shortcut menu to add specific foods/ingredients
 
 ## Tech Stack
 
 - Flutter (Material 3)
 - Dart SDK: >=3.0.0 <4.0.0
 - Hive and hive_flutter are included for persistent data workflows
+- NO server; all data stored locally
 
 ## Project Structure
 
@@ -57,27 +56,9 @@ flutter pub get
 flutter run
 ```
 
-## Development Notes
-
-- The repository currently contains both:
-  - Active prototype code in lib/main.dart
-  - Older app flow kept in commented form for reference and future restoration
-- If restoring the older flow, update main entrypoint/classes in lib/main.dart and ensure required dependencies remain in pubspec.yaml
-
-## Roadmap Ideas
-
-- Persist macro values and daily targets using Hive
-- Add user settings for custom increments and targets
-- Add daily reset logic and history charts
-- Add export/share for progress snapshots
-
 ## TODO
 
 - Add history function to see the additions of macros throughout the day, either via the increment/decrement buttons or the shortcut menu.
 - Add calorie estimate to the bottom of the main panel.
 - Add calorie estimate to the "view" panel for previous entries accessed via the calendar.
 - Calories are NOT alterable, simply calculated based on the macro data.
-
-## License
-
-No license file is currently defined.
